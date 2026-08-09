@@ -1,0 +1,13 @@
+Student ID: 20244103061 | Name: S.M. ABID HASSAN | Course: CSE-341 | Result: 3.04
+Student ID: 20244103062 | Name: AKASH | Course: CSE-341 | Result: 3.11
+Student ID: 20244103061 | Name: TOWFAQUE | Course: CSE-341 | Result: 3.22
+Student ID: 20244103061 | Name: UTSHO | Course: CSE-341 | Result: 3.30
+Student ID: 20244103061 | Name: NOOR | Course: CSE-341 | Result: 3.37
+Student ID: 20244103061 | Name: RONY | Course: CSE-341 | Result: 3.43
+Student ID: 20244103061 | Name: SHIHAB | Course: CSE-341 | Result: 3.55
+Student ID: 20244103061 | Name: SABIT | Course: CSE-341 | Result: 2.97
+Student ID: 20244103061 | Name: TAMIM | Course: CSE-341 | Result: 2.92
+Student ID: 20244103061 | Name: SHOVO | Course: CSE-341 | Result: 2.61
+Student ID: 20244103061 | Name: S.M. ABID HASSAN | Course: CSE-341 | Result: 3.04
+
+
